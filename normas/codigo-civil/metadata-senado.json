@@ -3,7 +3,7 @@
     "Metadados": {
       "DataVersaoServico": "2017-02-01",
       "DescricaoDataSet": "Obtém detalhes de uma Norma Jurídica por meio da sua URN.",
-      "Versao": "24/09/2026 10:38:41",
+      "Versao": "11/12/2026 22:42:01",
       "VersaoServico": "3"
     },
     "documentos": {
@@ -15,8 +15,9 @@
             ]
           },
           "classes": {
-            "classe": "Classificação Temática Unificada / Jurídico / Direito Civil"
+            "classe": "Jurídico / Direito Civil"
           },
+          "dataAtualizacao": "2026-12-10T11:30:24Z",
           "disps": {
             "disp": [
               {
@@ -533,6 +534,19 @@
                 }
               },
               {
+                "codItemDocumento": "44606213",
+                "nomeDispositivo": "Art. 206, § 6 [Lei nº 10.406 de 10/01/2002]",
+                "refs": {
+                  "ref": [
+                    {
+                      "codNormaPosterior": "44602498",
+                      "comentario": "Acréscimo (Declaração de Alteração Permanente)",
+                      "dispositivo": "Lei nº 15.579 de 09/12/2026"
+                    }
+                  ]
+                }
+              },
+              {
                 "codItemDocumento": "33369123",
                 "nomeDispositivo": "Art. 206-A, caput [Lei nº 10.406 de 10/01/2002]",
                 "refs": {
@@ -576,7 +590,7 @@
               {
                 "codItemDocumento": "17725476",
                 "nomeDispositivo": "Art. 225, caput, Inciso 12 [Lei nº 10.406 de 10/01/2002]",
-                "refs": ""
+                "refs": null
               },
               {
                 "codItemDocumento": "12295532",
@@ -851,7 +865,7 @@
               {
                 "codItemDocumento": "38672450",
                 "nomeDispositivo": "Art. 418, caput, Inciso 3 [Lei nº 10.406 de 10/01/2002]",
-                "refs": ""
+                "refs": null
               },
               {
                 "codItemDocumento": "30922897",
@@ -944,7 +958,7 @@
               {
                 "codItemDocumento": "32633736",
                 "nomeDispositivo": "Art. 478 [Lei nº 10.406 de 10/01/2002]",
-                "refs": ""
+                "refs": null
               },
               {
                 "codItemDocumento": "32633780",
@@ -962,7 +976,7 @@
               {
                 "codItemDocumento": "32633739",
                 "nomeDispositivo": "Art. 479 [Lei nº 10.406 de 10/01/2002]",
-                "refs": ""
+                "refs": null
               },
               {
                 "codItemDocumento": "32633784",
@@ -980,7 +994,7 @@
               {
                 "codItemDocumento": "32633742",
                 "nomeDispositivo": "Art. 480 [Lei nº 10.406 de 10/01/2002]",
-                "refs": ""
+                "refs": null
               },
               {
                 "codItemDocumento": "32633788",
@@ -1955,14 +1969,14 @@
                 "refs": {
                   "ref": [
                     {
-                      "codNormaPosterior": "38544179",
-                      "comentario": "Declaração de Interpretação conforme a Constituição (Declaração de Alteração Permanente)",
-                      "dispositivo": "Acórdão da Ação Direta de Inconstitucionalidade nº 7.055 de 22/05/2024"
-                    },
-                    {
                       "codNormaPosterior": "38544244",
                       "comentario": "Declaração de Interpretação conforme a Constituição (Declaração de Alteração Permanente)",
                       "dispositivo": "Acórdão da Ação Direta de Inconstitucionalidade nº 6.792 de 22/05/2024"
+                    },
+                    {
+                      "codNormaPosterior": "38544179",
+                      "comentario": "Declaração de Interpretação conforme a Constituição (Declaração de Alteração Permanente)",
+                      "dispositivo": "Acórdão da Ação Direta de Inconstitucionalidade nº 7.055 de 22/05/2024"
                     }
                   ]
                 }
@@ -3116,7 +3130,7 @@
               {
                 "codItemDocumento": "17725495",
                 "nomeDispositivo": "Art. 1358-A [Lei nº 10.406 de 10/01/2002]",
-                "refs": ""
+                "refs": null
               },
               {
                 "codItemDocumento": "40710991",
@@ -3591,7 +3605,7 @@
               {
                 "codItemDocumento": "30759275",
                 "nomeDispositivo": "Art. 1358-O [Lei nº 10.406 de 10/01/2002]",
-                "refs": ""
+                "refs": null
               },
               {
                 "codItemDocumento": "40345058",
@@ -3661,7 +3675,7 @@
               {
                 "codItemDocumento": "30759281",
                 "nomeDispositivo": "Art. 1358-Q [Lei nº 10.406 de 10/01/2002]",
-                "refs": ""
+                "refs": null
               },
               {
                 "codItemDocumento": "40345136",
@@ -4169,7 +4183,7 @@
               {
                 "codItemDocumento": "37774721",
                 "nomeDispositivo": "Art. 1477, § 1 [Lei nº 10.406 de 10/01/2002]",
-                "refs": ""
+                "refs": null
               },
               {
                 "codItemDocumento": "37807426",
@@ -4314,7 +4328,7 @@
               {
                 "codItemDocumento": "17725509",
                 "nomeDispositivo": "Art. 1510-C [Lei nº 10.406 de 10/01/2002]",
-                "refs": ""
+                "refs": null
               },
               {
                 "codItemDocumento": "40711049",
@@ -4397,7 +4411,7 @@
               {
                 "codItemDocumento": "17725498",
                 "nomeDispositivo": "Art. 1510-E [Lei nº 10.406 de 10/01/2002]",
-                "refs": ""
+                "refs": null
               },
               {
                 "codItemDocumento": "40711062",
@@ -7168,7 +7182,7 @@
                 "codnormaAnterior": "573283",
                 "comentario": "Declaração de Revogação Permanente da Norma no Todo",
                 "datAssinatura": "01/01/1916",
-                "itens": "",
+                "itens": null,
                 "nomeNormaAnterior": "Lei nº 3.071 de 01/01/1916"
               }
             ]
@@ -7196,13 +7210,26 @@
               {
                 "coluna": "1",
                 "data": "11/01/2002",
+                "dataAtualizacao": "2024-07-23T18:41:40Z",
                 "dispositivo": "Publicação Original   [Diário Oficial da União  de 11/01/2002] (p. 1, col. 1)",
                 "fonte": "Diário Oficial da União  de 11/01/2002",
                 "id": "14351563",
+                "idBinario": "15676634",
+                "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
                 "pagina": "1",
                 "siglaFonte": "DOU-2002-01-11",
                 "temTexto": "S",
-                "tipo": "PUB"
+                "tipo": "PUB",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=11/01/2002"
+              },
+              {
+                "dataAtualizacao": "2026-12-10T11:33:11Z",
+                "dispositivo": "Compilação Monovigente na CD  ",
+                "id": "34609989",
+                "idBinario": "34620807",
+                "mime": "application/msword",
+                "temTexto": "S",
+                "tipo": "ATMVACD"
               }
             ]
           },
@@ -7226,7 +7253,8 @@
                 "nomeNormaPosterior": "Medida Provisória nº 75 de 24/10/2002",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 25/10/2002] (p. 1, col. 3)",
                 "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=25/10/2002"
               },
               {
                 "codnormaposterior": "553090",
@@ -7246,7 +7274,8 @@
                 "nomeNormaPosterior": "Medida Provisória nº 104 de 09/01/2003",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 10/01/2003] (p. 1, col. 2)",
                 "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=10/01/2003"
               },
               {
                 "codnormaposterior": "552553",
@@ -7266,33 +7295,8 @@
                 "nomeNormaPosterior": "Lei nº 10.677 de 22/05/2003",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 23/05/2003] (p. 1, col. 2)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "552553",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "22/05/2003",
-                "datapub": "23/05/2003",
-                "edicao": "13837039",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 10.677 de 22/05/2003",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 23/05/2003] (p. 1, col. 2)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "552701",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "22/12/2003",
-                "datapub": "23/12/2003",
-                "edicao": "13843701",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 10.825 de 22/12/2003",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 23/12/2003] (p. 1, col. 2)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=23/05/2003"
               },
               {
                 "codnormaposterior": "552701",
@@ -7316,7 +7320,8 @@
                 "nomeNormaPosterior": "Lei nº 10.825 de 22/12/2003",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 23/12/2003] (p. 1, col. 2)",
                 "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=23/12/2003"
               },
               {
                 "codnormaposterior": "552714",
@@ -7336,59 +7341,8 @@
                 "nomeNormaPosterior": "Lei nº 10.838 de 30/01/2004",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 02/02/2004] (p. 2, col. 3)",
                 "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "552714",
-                "coluna": "3",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "30/01/2004",
-                "datapub": "02/02/2004",
-                "edicao": "13841449",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 10.838 de 30/01/2004",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 02/02/2004] (p. 2, col. 3)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "552807",
-                "coluna": "1",
-                "comentario": "Declaração de Acréscimo Vetado",
-                "datAssinatura": "02/08/2004",
-                "datapub": "03/08/2004",
-                "edicao": "13837017",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 10.931 de 02/08/2004",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 03/08/2004] (p. 17, col. 1)",
-                "pagina": "17",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "552807",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Vetada",
-                "datAssinatura": "02/08/2004",
-                "datapub": "03/08/2004",
-                "edicao": "13837017",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 10.931 de 02/08/2004",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 03/08/2004] (p. 17, col. 1)",
-                "pagina": "17",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "552807",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "02/08/2004",
-                "datapub": "03/08/2004",
-                "edicao": "13837017",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 10.931 de 02/08/2004",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 03/08/2004] (p. 17, col. 1)",
-                "pagina": "17",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=2&data=02/02/2004"
               },
               {
                 "codnormaposterior": "552807",
@@ -7428,7 +7382,8 @@
                 "nomeNormaPosterior": "Lei nº 10.931 de 02/08/2004",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 03/08/2004] (p. 17, col. 1)",
                 "pagina": "17",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=17&data=03/08/2004"
               },
               {
                 "codnormaposterior": "553350",
@@ -7448,20 +7403,8 @@
                 "nomeNormaPosterior": "Medida Provisória nº 234 de 10/01/2005",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 11/01/2005] (p. 1, col. 3)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "570556",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "06/04/2005",
-                "datapub": "07/04/2005",
-                "edicao": "13843869",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 11.107 de 06/04/2005",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 07/04/2005] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=11/01/2005"
               },
               {
                 "codnormaposterior": "570556",
@@ -7481,20 +7424,8 @@
                 "nomeNormaPosterior": "Lei nº 11.107 de 06/04/2005",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 07/04/2005] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "570576",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "28/06/2005",
-                "datapub": "29/06/2005",
-                "edicao": "13830555",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 11.127 de 28/06/2005",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 29/06/2005] (p. 1, col. 2)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=07/04/2005"
               },
               {
                 "codnormaposterior": "570576",
@@ -7534,20 +7465,8 @@
                 "nomeNormaPosterior": "Lei nº 11.127 de 28/06/2005",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 29/06/2005] (p. 1, col. 2)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "572819",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "16/02/2006",
-                "datapub": "17/02/2006",
-                "edicao": "13830584",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 11.280 de 16/02/2006",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 17/02/2006] (p. 2, col. 2)",
-                "pagina": "2",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=29/06/2005"
               },
               {
                 "codnormaposterior": "572819",
@@ -7567,7 +7486,8 @@
                 "nomeNormaPosterior": "Lei nº 11.280 de 16/02/2006",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 17/02/2006] (p. 2, col. 2)",
                 "pagina": "2",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=2&data=17/02/2006"
               },
               {
                 "codnormaposterior": "572633",
@@ -7591,46 +7511,8 @@
                 "nomeNormaPosterior": "Lei nº 11.481 de 31/05/2007",
                 "nomePub": "Publicação Original   [Diário Oficial da União - Edição Extra  de 31/05/2007] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "723"
-              },
-              {
-                "codnormaposterior": "572633",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "31/05/2007",
-                "datapub": "31/05/2007",
-                "edicao": "14053755",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 11.481 de 31/05/2007",
-                "nomePub": "Publicação Original   [Diário Oficial da União - Edição Extra  de 31/05/2007] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "723"
-              },
-              {
-                "codnormaposterior": "582120",
-                "coluna": "2",
-                "comentario": "Declaração de Acréscimo Vetado",
-                "datAssinatura": "13/06/2008",
-                "datapub": "16/06/2008",
-                "edicao": "13846178",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 11.698 de 13/06/2008",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 16/06/2008] (p. 8, col. 2)",
-                "pagina": "8",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "582120",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "13/06/2008",
-                "datapub": "16/06/2008",
-                "edicao": "13846178",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 11.698 de 13/06/2008",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 16/06/2008] (p. 8, col. 2)",
-                "pagina": "8",
-                "tipoEdicao": "750"
+                "tipoEdicao": "723",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1000&pagina=1&data=31/05/2007"
               },
               {
                 "codnormaposterior": "582120",
@@ -7654,7 +7536,8 @@
                 "nomeNormaPosterior": "Lei nº 11.698 de 13/06/2008",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 16/06/2008] (p. 8, col. 2)",
                 "pagina": "8",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=8&data=16/06/2008"
               },
               {
                 "codnormaposterior": "572883",
@@ -7678,46 +7561,8 @@
                 "nomeNormaPosterior": "Lei Complementar nº 128 de 19/12/2008",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 22/12/2008] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "572883",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "19/12/2008",
-                "datapub": "22/12/2008",
-                "edicao": "13839603",
-                "itens": "",
-                "nomeNormaPosterior": "Lei Complementar nº 128 de 19/12/2008",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 22/12/2008] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "580233",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "03/08/2009",
-                "datapub": "04/08/2009",
-                "edicao": "13846223",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 12.010 de 03/08/2009",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 04/08/2009] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "580233",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "03/08/2009",
-                "datapub": "04/08/2009",
-                "edicao": "13846223",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 12.010 de 03/08/2009",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 04/08/2009] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=22/12/2008"
               },
               {
                 "codnormaposterior": "580233",
@@ -7793,20 +7638,8 @@
                 "nomeNormaPosterior": "Lei nº 12.010 de 03/08/2009",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 04/08/2009] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "580825",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "17/12/2009",
-                "datapub": "18/12/2009",
-                "edicao": "13837385",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 12.133 de 17/12/2009",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 18/12/2009] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=04/08/2009"
               },
               {
                 "codnormaposterior": "580825",
@@ -7826,20 +7659,8 @@
                 "nomeNormaPosterior": "Lei nº 12.133 de 17/12/2009",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 18/12/2009] (p. 2, col. 1)",
                 "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "575878",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "19/05/2010",
-                "datapub": "20/05/2010",
-                "edicao": "13839672",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 12.236 de 19/05/2010",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 20/05/2010] (p. 3, col. 1)",
-                "pagina": "3",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=2&data=18/12/2009"
               },
               {
                 "codnormaposterior": "575878",
@@ -7859,7 +7680,8 @@
                 "nomeNormaPosterior": "Lei nº 12.236 de 19/05/2010",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 20/05/2010] (p. 3, col. 1)",
                 "pagina": "3",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=3&data=20/05/2010"
               },
               {
                 "codnormaposterior": "585341",
@@ -7879,33 +7701,8 @@
                 "nomeNormaPosterior": "Lei nº 12.344 de 09/12/2010",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 10/12/2010] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "585341",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "09/12/2010",
-                "datapub": "10/12/2010",
-                "edicao": "13841936",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 12.344 de 09/12/2010",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 10/12/2010] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "585372",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "30/12/2010",
-                "datapub": "31/12/2010",
-                "edicao": "13839694",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 12.375 de 30/12/2010",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 31/12/2010] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=10/12/2010"
               },
               {
                 "codnormaposterior": "585372",
@@ -7925,7 +7722,8 @@
                 "nomeNormaPosterior": "Lei nº 12.375 de 30/12/2010",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 31/12/2010] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=31/12/2010"
               },
               {
                 "codnormaposterior": "585395",
@@ -7945,33 +7743,8 @@
                 "nomeNormaPosterior": "Lei nº 12.398 de 28/03/2011",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 29/03/2011] (p. 2, col. 1)",
                 "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "585395",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "28/03/2011",
-                "datapub": "29/03/2011",
-                "edicao": "13835295",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 12.398 de 28/03/2011",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 29/03/2011] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "585396",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "01/04/2011",
-                "datapub": "04/04/2011",
-                "edicao": "13830786",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 12.399 de 01/04/2011",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 04/04/2011] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=2&data=29/03/2011"
               },
               {
                 "codnormaposterior": "585396",
@@ -7991,7 +7764,8 @@
                 "nomeNormaPosterior": "Lei nº 12.399 de 01/04/2011",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 04/04/2011] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=04/04/2011"
               },
               {
                 "codnormaposterior": "585421",
@@ -8011,33 +7785,8 @@
                 "nomeNormaPosterior": "Lei nº 12.424 de 16/06/2011",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 17/06/2011] (p. 2, col. 2)",
                 "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "585421",
-                "coluna": "2",
-                "comentario": "Declaração de Acréscimo Vetado",
-                "datAssinatura": "16/06/2011",
-                "datapub": "17/06/2011",
-                "edicao": "13837465",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 12.424 de 16/06/2011",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 17/06/2011] (p. 2, col. 2)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "585421",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "16/06/2011",
-                "datapub": "17/06/2011",
-                "edicao": "13837465",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 12.424 de 16/06/2011",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 17/06/2011] (p. 2, col. 2)",
-                "pagina": "2",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=2&data=17/06/2011"
               },
               {
                 "codnormaposterior": "585438",
@@ -8065,46 +7814,8 @@
                 "nomeNormaPosterior": "Lei nº 12.441 de 11/07/2011",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 12/07/2011] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "585438",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "11/07/2011",
-                "datapub": "12/07/2011",
-                "edicao": "13835296",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 12.441 de 11/07/2011",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 12/07/2011] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "585438",
-                "coluna": "1",
-                "comentario": "Declaração de Acréscimo Vetado",
-                "datAssinatura": "11/07/2011",
-                "datapub": "12/07/2011",
-                "edicao": "13835296",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 12.441 de 11/07/2011",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 12/07/2011] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584326",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "31/08/2011",
-                "datapub": "01/09/2011",
-                "edicao": "13846282",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 12.470 de 31/08/2011",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 01/09/2011] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=12/07/2011"
               },
               {
                 "codnormaposterior": "584326",
@@ -8128,40 +7839,8 @@
                 "nomeNormaPosterior": "Lei nº 12.470 de 31/08/2011",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 01/09/2011] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "589484",
-                "coluna": "3",
-                "comentario": "Declaração de Legislação Correlata",
-                "datAssinatura": "29/09/2011",
-                "datapub": "30/09/2011",
-                "edicao": "13841966",
-                "itens": {
-                  "item": [
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 1179 "
-                    }
-                  ]
-                },
-                "nomeNormaPosterior": "Decreto nº 7.574 de 29/09/2011",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 30/09/2011] (p. 6, col. 3)",
-                "pagina": "6",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "589530",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "04/04/2012",
-                "datapub": "05/04/2012",
-                "edicao": "13837587",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 12.607 de 04/04/2012",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 05/04/2012] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=01/09/2011"
               },
               {
                 "codnormaposterior": "589530",
@@ -8181,7 +7860,8 @@
                 "nomeNormaPosterior": "Lei nº 12.607 de 04/04/2012",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 05/04/2012] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=05/04/2012"
               },
               {
                 "codnormaposterior": "579797",
@@ -8201,7 +7881,8 @@
                 "nomeNormaPosterior": "Medida Provisória nº 619 de 06/06/2013",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 07/06/2013] (p. 1, col. 3)",
                 "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=07/06/2013"
               },
               {
                 "codnormaposterior": "591321",
@@ -8221,40 +7902,8 @@
                 "nomeNormaPosterior": "Lei nº 12.873 de 24/10/2013",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 25/10/2013] (p. 1, col. 2)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "591321",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "24/10/2013",
-                "datapub": "25/10/2013",
-                "edicao": "13844249",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 12.873 de 24/10/2013",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 25/10/2013] (p. 1, col. 2)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "591327",
-                "coluna": "1",
-                "comentario": "Declaração de Legislação Correlata",
-                "datAssinatura": "05/11/2013",
-                "datapub": "06/11/2013",
-                "edicao": "13844272",
-                "itens": {
-                  "item": [
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 2031 "
-                    }
-                  ]
-                },
-                "nomeNormaPosterior": "Lei nº 12.879 de 05/11/2013",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 06/11/2013] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=25/10/2013"
               },
               {
                 "codnormaposterior": "572902",
@@ -8274,33 +7923,8 @@
                 "nomeNormaPosterior": "Lei Complementar nº 147 de 07/08/2014",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 08/08/2014] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "572902",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "07/08/2014",
-                "datapub": "08/08/2014",
-                "edicao": "13833655",
-                "itens": "",
-                "nomeNormaPosterior": "Lei Complementar nº 147 de 07/08/2014",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 08/08/2014] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584854",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "13/11/2014",
-                "datapub": "14/11/2014",
-                "edicao": "13839855",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.043 de 13/11/2014",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 14/11/2014] (p. 3, col. 1)",
-                "pagina": "3",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=08/08/2014"
               },
               {
                 "codnormaposterior": "584854",
@@ -8328,20 +7952,8 @@
                 "nomeNormaPosterior": "Lei nº 13.043 de 13/11/2014",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 14/11/2014] (p. 3, col. 1)",
                 "pagina": "3",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584870",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "22/12/2014",
-                "datapub": "23/12/2014",
-                "edicao": "13835427",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.058 de 22/12/2014",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 23/12/2014] (p. 2, col. 2)",
-                "pagina": "2",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=3&data=14/11/2014"
               },
               {
                 "codnormaposterior": "584870",
@@ -8373,7 +7985,8 @@
                 "nomeNormaPosterior": "Lei nº 13.058 de 22/12/2014",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 23/12/2014] (p. 2, col. 2)",
                 "pagina": "2",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=2&data=23/12/2014"
               },
               {
                 "codnormaposterior": "584917",
@@ -8441,70 +8054,8 @@
                 "nomeNormaPosterior": "Lei nº 13.105 de 16/03/2015",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 17/03/2015] (p. 1, col. 2)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584917",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "16/03/2015",
-                "datapub": "17/03/2015",
-                "edicao": "13833272",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.105 de 16/03/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 17/03/2015] (p. 1, col. 2)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584917",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "16/03/2015",
-                "datapub": "17/03/2015",
-                "edicao": "13833272",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.105 de 16/03/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 17/03/2015] (p. 1, col. 2)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "42649125",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "16/06/2015",
-                "datapub": "16/02/2016",
-                "edicao": "13828774",
-                "itens": {
-                  "item": [
-                    {
-                      "comentario": "Declaração de Interpretação conforme a Constituição",
-                      "dispositivo": "Art. 20, caput "
-                    },
-                    {
-                      "comentario": "Declaração de Interpretação conforme a Constituição",
-                      "dispositivo": "Art. 21, caput "
-                    }
-                  ]
-                },
-                "nomeNormaPosterior": "Acórdão da Ação Direta de Inconstitucionalidade nº 4.815 de 16/06/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 16/02/2016] (p. 1, col. 2)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584958",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "06/07/2015",
-                "datapub": "07/07/2015",
-                "edicao": "13828862",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.146 de 06/07/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 07/07/2015] (p. 2, col. 2)",
-                "pagina": "2",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=17/03/2015"
               },
               {
                 "codnormaposterior": "584958",
@@ -8652,137 +8203,8 @@
                 "nomeNormaPosterior": "Lei nº 13.146 de 06/07/2015",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 07/07/2015] (p. 2, col. 2)",
                 "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584958",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "06/07/2015",
-                "datapub": "07/07/2015",
-                "edicao": "13828862",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.146 de 06/07/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 07/07/2015] (p. 2, col. 2)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584958",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "06/07/2015",
-                "datapub": "07/07/2015",
-                "edicao": "13828862",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.146 de 06/07/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 07/07/2015] (p. 2, col. 2)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584958",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "06/07/2015",
-                "datapub": "07/07/2015",
-                "edicao": "13828862",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.146 de 06/07/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 07/07/2015] (p. 2, col. 2)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584958",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "06/07/2015",
-                "datapub": "07/07/2015",
-                "edicao": "13828862",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.146 de 06/07/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 07/07/2015] (p. 2, col. 2)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584958",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "06/07/2015",
-                "datapub": "07/07/2015",
-                "edicao": "13828862",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.146 de 06/07/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 07/07/2015] (p. 2, col. 2)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584958",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "06/07/2015",
-                "datapub": "07/07/2015",
-                "edicao": "13828862",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.146 de 06/07/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 07/07/2015] (p. 2, col. 2)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584958",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "06/07/2015",
-                "datapub": "07/07/2015",
-                "edicao": "13828862",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.146 de 06/07/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 07/07/2015] (p. 2, col. 2)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584958",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "06/07/2015",
-                "datapub": "07/07/2015",
-                "edicao": "13828862",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.146 de 06/07/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 07/07/2015] (p. 2, col. 2)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584963",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "28/07/2015",
-                "datapub": "29/07/2015",
-                "edicao": "13842152",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.151 de 28/07/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 29/07/2015] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584963",
-                "coluna": "1",
-                "comentario": "Declaração de Acréscimo Vetado",
-                "datAssinatura": "28/07/2015",
-                "datapub": "29/07/2015",
-                "edicao": "13842152",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.151 de 28/07/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 29/07/2015] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=2&data=07/07/2015"
               },
               {
                 "codnormaposterior": "584963",
@@ -8810,33 +8232,8 @@
                 "nomeNormaPosterior": "Lei nº 13.151 de 28/07/2015",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 29/07/2015] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584963",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "28/07/2015",
-                "datapub": "29/07/2015",
-                "edicao": "13842152",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.151 de 28/07/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 29/07/2015] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584963",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "28/07/2015",
-                "datapub": "29/07/2015",
-                "edicao": "13842152",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.151 de 28/07/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 29/07/2015] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=29/07/2015"
               },
               {
                 "codnormaposterior": "584988",
@@ -8856,40 +8253,8 @@
                 "nomeNormaPosterior": "Lei nº 13.176 de 21/10/2015",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 22/10/2015] (p. 4, col. 1)",
                 "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "27459882",
-                "coluna": "1",
-                "comentario": "Declaração de Constitucionalidade",
-                "datAssinatura": "21/10/2015",
-                "datapub": "16/08/2018",
-                "edicao": "27459592",
-                "itens": {
-                  "item": [
-                    {
-                      "comentario": "Dispositivo com Parte de Texto Declarado Constitucional",
-                      "dispositivo": "Art. 1361, § 1 "
-                    }
-                  ]
-                },
-                "nomeNormaPosterior": "Acórdão da Ação Direta de Inconstitucionalidade nº 4.333 de 21/10/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 16/08/2018] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "584988",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "21/10/2015",
-                "datapub": "22/10/2015",
-                "edicao": "13833239",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.176 de 21/10/2015",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 22/10/2015] (p. 4, col. 1)",
-                "pagina": "4",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=4&data=22/10/2015"
               },
               {
                 "codnormaposterior": "579959",
@@ -8921,35 +8286,8 @@
                 "nomeNormaPosterior": "Medida Provisória nº 700 de 08/12/2015",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 09/12/2015] (p. 4, col. 2)",
                 "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "592233",
-                "coluna": "1",
-                "comentario": "Declaração de Legislação Correlata",
-                "datAssinatura": "06/07/2016",
-                "datapub": "07/07/2016",
-                "edicao": "13830995",
-                "itens": {
-                  "item": [
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 1134 "
-                    },
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 1139 "
-                    },
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 1141 "
-                    }
-                  ]
-                },
-                "nomeNormaPosterior": "Decreto nº 8.803 de 06/07/2016",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 07/07/2016] (p. 13, col. 1)",
-                "pagina": "13",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=4&data=09/12/2015"
               },
               {
                 "codnormaposterior": "553902",
@@ -8977,7 +8315,8 @@
                 "nomeNormaPosterior": "Medida Provisória nº 759 de 22/12/2016",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 23/12/2016] (p. 4, col. 1)",
                 "pagina": "4",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=4&data=23/12/2016"
               },
               {
                 "codnormaposterior": "17668401",
@@ -8985,6 +8324,7 @@
                 "comentario": "Declaração de Alteração Permanente",
                 "datAssinatura": "30/03/2017",
                 "datapub": "31/03/2017",
+                "docComplementar": "17670844",
                 "edicao": "17667390",
                 "itens": {
                   "item": [
@@ -8998,23 +8338,12 @@
                     }
                   ]
                 },
+                "nomeDocComplementar": "Mensagem de Veto Parcial nº 97 de 30/03/2017",
                 "nomeNormaPosterior": "Lei nº 13.425 de 30/03/2017",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 31/03/2017] (p. 1, col. 3)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "17723904",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "11/07/2017",
-                "datapub": "12/07/2017",
-                "edicao": "17723179",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.465 de 11/07/2017",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 12/07/2017] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=31/03/2017"
               },
               {
                 "codnormaposterior": "17723904",
@@ -9102,33 +8431,8 @@
                 "nomeNormaPosterior": "Lei nº 13.465 de 11/07/2017",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 12/07/2017] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "17723904",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "11/07/2017",
-                "datapub": "12/07/2017",
-                "edicao": "17723179",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.465 de 11/07/2017",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 12/07/2017] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "17759282",
-                "coluna": "3",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "28/08/2017",
-                "datapub": "29/08/2017",
-                "edicao": "17759201",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.476 de 28/08/2017",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 29/08/2017] (p. 5, col. 3)",
-                "pagina": "5",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=1&data=12/07/2017"
               },
               {
                 "codnormaposterior": "17759282",
@@ -9168,20 +8472,8 @@
                 "nomeNormaPosterior": "Lei nº 13.476 de 28/08/2017",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 29/08/2017] (p. 5, col. 3)",
                 "pagina": "5",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "26288660",
-                "coluna": "3",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "22/11/2017",
-                "datapub": "23/11/2017",
-                "edicao": "26288571",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.509 de 22/11/2017",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 23/11/2017] (p. 1, col. 3)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=1&pagina=5&data=29/08/2017"
               },
               {
                 "codnormaposterior": "26288660",
@@ -9201,20 +8493,8 @@
                 "nomeNormaPosterior": "Lei nº 13.509 de 22/11/2017",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 23/11/2017] (p. 1, col. 3)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "26314458",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "07/12/2017",
-                "datapub": "08/12/2017",
-                "edicao": "26314430",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.532 de 07/12/2017",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 08/12/2017] (p. 7, col. 1)",
-                "pagina": "7",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=1&data=23/11/2017"
               },
               {
                 "codnormaposterior": "26314458",
@@ -9238,20 +8518,8 @@
                 "nomeNormaPosterior": "Lei nº 13.532 de 07/12/2017",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 08/12/2017] (p. 7, col. 1)",
                 "pagina": "7",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "27481236",
-                "coluna": "3",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "24/09/2018",
-                "datapub": "25/09/2018",
-                "edicao": "27481098",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.715 de 24/09/2018",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 25/09/2018] (p. 1, col. 3)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=7&data=08/12/2017"
               },
               {
                 "codnormaposterior": "27481236",
@@ -9271,20 +8539,8 @@
                 "nomeNormaPosterior": "Lei nº 13.715 de 24/09/2018",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 25/09/2018] (p. 1, col. 3)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "30757244",
-                "coluna": "1",
-                "comentario": "Declaração de Acréscimo Vetado",
-                "datAssinatura": "20/12/2018",
-                "datapub": "21/12/2018",
-                "edicao": "30757186",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.777 de 20/12/2018",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 21/12/2018] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=1&data=25/09/2018"
               },
               {
                 "codnormaposterior": "30757244",
@@ -9292,32 +8548,7 @@
                 "comentario": "Declaração de Alteração Permanente",
                 "datAssinatura": "20/12/2018",
                 "datapub": "21/12/2018",
-                "edicao": "30757186",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.777 de 20/12/2018",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 21/12/2018] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "30757244",
-                "coluna": "1",
-                "comentario": "Declaração de Acréscimo Vetado",
-                "datAssinatura": "20/12/2018",
-                "datapub": "21/12/2018",
-                "edicao": "30757186",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.777 de 20/12/2018",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 21/12/2018] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "30757244",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "20/12/2018",
-                "datapub": "21/12/2018",
+                "docComplementar": "30757274",
                 "edicao": "30757186",
                 "itens": {
                   "item": [
@@ -9487,49 +8718,12 @@
                     }
                   ]
                 },
+                "nomeDocComplementar": "Mensagem de Veto Parcial nº 763 de 20/12/2018",
                 "nomeNormaPosterior": "Lei nº 13.777 de 20/12/2018",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 21/12/2018] (p. 2, col. 1)",
                 "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "30757244",
-                "coluna": "1",
-                "comentario": "Declaração de Acréscimo Vetado",
-                "datAssinatura": "20/12/2018",
-                "datapub": "21/12/2018",
-                "edicao": "30757186",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.777 de 20/12/2018",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 21/12/2018] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "30772912",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "03/01/2019",
-                "datapub": "04/01/2019",
-                "edicao": "30772550",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.792 de 03/01/2019",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 04/01/2019] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "30772912",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "03/01/2019",
-                "datapub": "04/01/2019",
-                "edicao": "30772550",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.792 de 03/01/2019",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 04/01/2019] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=2&data=21/12/2018"
               },
               {
                 "codnormaposterior": "30772912",
@@ -9557,33 +8751,8 @@
                 "nomeNormaPosterior": "Lei nº 13.792 de 03/01/2019",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 04/01/2019] (p. 2, col. 1)",
                 "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "30772912",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "03/01/2019",
-                "datapub": "04/01/2019",
-                "edicao": "30772550",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.792 de 03/01/2019",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 04/01/2019] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "30842897",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "12/03/2019",
-                "datapub": "13/03/2019",
-                "edicao": "30842917",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.811 de 12/03/2019",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 13/03/2019] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=2&data=04/01/2019"
               },
               {
                 "codnormaposterior": "30842897",
@@ -9603,20 +8772,8 @@
                 "nomeNormaPosterior": "Lei nº 13.811 de 12/03/2019",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 13/03/2019] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "30922439",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Provisória",
-                "datAssinatura": "30/04/2019",
-                "datapub": "30/04/2019",
-                "edicao": "30921736",
-                "itens": "",
-                "nomeNormaPosterior": "Medida Provisória nº 881 de 30/04/2019",
-                "nomePub": "Publicação Original   [Diário Oficial da União - Edição Extra  de 30/04/2019 - nº 82-B] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "723"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=1&data=13/03/2019"
               },
               {
                 "codnormaposterior": "30922439",
@@ -9692,35 +8849,8 @@
                 "nomeNormaPosterior": "Medida Provisória nº 881 de 30/04/2019",
                 "nomePub": "Publicação Original   [Diário Oficial da União - Edição Extra  de 30/04/2019 - nº 82-B] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "723"
-              },
-              {
-                "codnormaposterior": "30935808",
-                "coluna": "2",
-                "comentario": "Declaração de Legislação Correlata",
-                "datAssinatura": "08/05/2019",
-                "datapub": "09/05/2019",
-                "edicao": "30935748",
-                "itens": {
-                  "item": [
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 1134 "
-                    },
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 1139 "
-                    },
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 1141 "
-                    }
-                  ]
-                },
-                "nomeNormaPosterior": "Decreto nº 9.787 de 08/05/2019",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 09/05/2019] (p. 1, col. 2)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "723",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=601&pagina=1&data=30/04/2019"
               },
               {
                 "codnormaposterior": "31412289",
@@ -9728,32 +8858,7 @@
                 "comentario": "Declaração de Alteração Permanente",
                 "datAssinatura": "20/09/2019",
                 "datapub": "20/09/2019",
-                "edicao": "31412309",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.874 de 20/09/2019",
-                "nomePub": "Publicação Original   [Diário Oficial da União - Edição Extra  de 20/09/2019 - nº 183-B] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "723"
-              },
-              {
-                "codnormaposterior": "31412289",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "20/09/2019",
-                "datapub": "20/09/2019",
-                "edicao": "31412309",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 13.874 de 20/09/2019",
-                "nomePub": "Publicação Original   [Diário Oficial da União - Edição Extra  de 20/09/2019 - nº 183-B] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "723"
-              },
-              {
-                "codnormaposterior": "31412289",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "20/09/2019",
-                "datapub": "20/09/2019",
+                "docComplementar": "31412337",
                 "edicao": "31412309",
                 "itens": {
                   "item": [
@@ -9831,10 +8936,12 @@
                     }
                   ]
                 },
+                "nomeDocComplementar": "Mensagem de Veto Parcial nº 438 de 20/09/2019",
                 "nomeNormaPosterior": "Lei nº 13.874 de 20/09/2019",
                 "nomePub": "Publicação Original   [Diário Oficial da União - Edição Extra  de 20/09/2019 - nº 183-B] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "723"
+                "tipoEdicao": "723",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=601&pagina=1&data=20/09/2019"
               },
               {
                 "codnormaposterior": "32025586",
@@ -9858,33 +8965,8 @@
                 "nomeNormaPosterior": "Medida Provisória nº 931 de 30/03/2020",
                 "nomePub": "Publicação Original   [Diário Oficial da União - Edição Extra  de 30/03/2020 - nº 61-B] (p. 2, col. 1)",
                 "pagina": "2",
-                "tipoEdicao": "723"
-              },
-              {
-                "codnormaposterior": "32025586",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Provisória",
-                "datAssinatura": "30/03/2020",
-                "datapub": "30/03/2020",
-                "edicao": "32025189",
-                "itens": "",
-                "nomeNormaPosterior": "Medida Provisória nº 931 de 30/03/2020",
-                "nomePub": "Publicação Original   [Diário Oficial da União - Edição Extra  de 30/03/2020 - nº 61-B] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "723"
-              },
-              {
-                "codnormaposterior": "32025586",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Provisória",
-                "datAssinatura": "30/03/2020",
-                "datapub": "30/03/2020",
-                "edicao": "32025189",
-                "itens": "",
-                "nomeNormaPosterior": "Medida Provisória nº 931 de 30/03/2020",
-                "nomePub": "Publicação Original   [Diário Oficial da União - Edição Extra  de 30/03/2020 - nº 61-B] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "723"
+                "tipoEdicao": "723",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=601&pagina=2&data=30/03/2020"
               },
               {
                 "codnormaposterior": "32130165",
@@ -9904,114 +8986,8 @@
                 "nomeNormaPosterior": "Medida Provisória nº 958 de 24/04/2020",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 27/04/2020] (p. 2, col. 1)",
                 "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "32130165",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Provisória",
-                "datAssinatura": "24/04/2020",
-                "datapub": "27/04/2020",
-                "edicao": "32129843",
-                "itens": "",
-                "nomeNormaPosterior": "Medida Provisória nº 958 de 24/04/2020",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/04/2020] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "32250736",
-                "coluna": "2",
-                "comentario": "Declaração de Legislação Correlata",
-                "datAssinatura": "10/06/2020",
-                "datapub": "12/06/2020",
-                "edicao": "32250756",
-                "itens": {
-                  "item": [
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 59 "
-                    },
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 197 "
-                    },
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 198 "
-                    },
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 199 "
-                    },
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 207, caput "
-                    },
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 317 "
-                    },
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 393 "
-                    },
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 478, caput "
-                    },
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 479, caput "
-                    },
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 480, caput "
-                    },
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 1347 "
-                    },
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 1349 "
-                    },
-                    {
-                      "comentario": "Dispositivo Correlato",
-                      "dispositivo": "Art. 1350 "
-                    }
-                  ]
-                },
-                "nomeNormaPosterior": "Lei nº 14.010 de 10/06/2020",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 12/06/2020] (p. 1, col. 2)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "32512568",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "28/07/2020",
-                "datapub": "29/07/2020",
-                "edicao": "32512246",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.030 de 28/07/2020",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 29/07/2020] (p. 1, col. 2)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "32512568",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "28/07/2020",
-                "datapub": "29/07/2020",
-                "edicao": "32512246",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.030 de 28/07/2020",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 29/07/2020] (p. 1, col. 2)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=2&data=27/04/2020"
               },
               {
                 "codnormaposterior": "32512568",
@@ -10039,20 +9015,8 @@
                 "nomeNormaPosterior": "Lei nº 14.030 de 28/07/2020",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 29/07/2020] (p. 1, col. 2)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "32512568",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "28/07/2020",
-                "datapub": "29/07/2020",
-                "edicao": "32512246",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.030 de 28/07/2020",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 29/07/2020] (p. 1, col. 2)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=1&data=29/07/2020"
               },
               {
                 "codnormaposterior": "32595167",
@@ -10080,53 +9044,8 @@
                 "nomeNormaPosterior": "Medida Provisória nº 996 de 25/08/2020",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 26/08/2020] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "32595167",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Provisória",
-                "datAssinatura": "25/08/2020",
-                "datapub": "26/08/2020",
-                "edicao": "32595144",
-                "itens": "",
-                "nomeNormaPosterior": "Medida Provisória nº 996 de 25/08/2020",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 26/08/2020] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "32947504",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "26/11/2020",
-                "datapub": "27/11/2020",
-                "edicao": "32946754",
-                "itens": "",
-                "nomeNormaPosterior": "Ato do Presidente do Congresso Nacional nº 153 de 26/11/2020",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/11/2020] (p. 1, col. 2)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "33233027",
-                "coluna": "2",
-                "comentario": "Declaração de Constitucionalidade",
-                "datAssinatura": "04/12/2020",
-                "datapub": "17/02/2021",
-                "edicao": "33233004",
-                "itens": {
-                  "item": [
-                    {
-                      "comentario": "Dispositivo Declarado Constitucional",
-                      "dispositivo": "Art. 980-A, caput "
-                    }
-                  ]
-                },
-                "nomeNormaPosterior": "Acórdão da Ação Direta de Inconstitucionalidade nº 4.637 de 04/12/2020",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 17/02/2021] (p. 1, col. 2)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=1&data=26/08/2020"
               },
               {
                 "codnormaposterior": "33079815",
@@ -10154,33 +9073,8 @@
                 "nomeNormaPosterior": "Lei nº 14.118 de 12/01/2021",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 13/01/2021] (p. 1, col. 2)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "33079815",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "12/01/2021",
-                "datapub": "13/01/2021",
-                "edicao": "33079759",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.118 de 12/01/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 13/01/2021] (p. 1, col. 2)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "33358981",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Provisória",
-                "datAssinatura": "29/03/2021",
-                "datapub": "30/03/2021",
-                "edicao": "33358884",
-                "itens": "",
-                "nomeNormaPosterior": "Medida Provisória nº 1.040 de 29/03/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 30/03/2021] (p. 7, col. 2)",
-                "pagina": "7",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=1&data=13/01/2021"
               },
               {
                 "codnormaposterior": "33358981",
@@ -10200,7 +9094,8 @@
                 "nomeNormaPosterior": "Medida Provisória nº 1.040 de 29/03/2021",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 30/03/2021] (p. 7, col. 2)",
                 "pagina": "7",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=7&data=30/03/2021"
               },
               {
                 "codnormaposterior": "34125302",
@@ -10219,21 +9114,10 @@
                 },
                 "nomeNormaPosterior": "Lei Complementar nº 182 de 01/06/2021",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 02/06/2021] (p. 1, col. 1)",
+                "nota": "Esta alteração produzirá efeitos a partir de 31/08/2021.",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "34125302",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "01/06/2021",
-                "datapub": "02/06/2021",
-                "edicao": "34124533",
-                "itens": "",
-                "nomeNormaPosterior": "Lei Complementar nº 182 de 01/06/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 02/06/2021] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=1&data=02/06/2021"
               },
               {
                 "codnormaposterior": "34247869",
@@ -10253,20 +9137,8 @@
                 "nomeNormaPosterior": "Lei nº 14.179 de 30/06/2021",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 01/07/2021] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "34247869",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "30/06/2021",
-                "datapub": "01/07/2021",
-                "edicao": "34247774",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.179 de 30/06/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 01/07/2021] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=1&data=01/07/2021"
               },
               {
                 "codnormaposterior": "34657133",
@@ -10286,20 +9158,8 @@
                 "nomeNormaPosterior": "Lei nº 14.193 de 06/08/2021",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 09/08/2021] (p. 2, col. 1)",
                 "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "34657133",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "06/08/2021",
-                "datapub": "09/08/2021",
-                "edicao": "34657153",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.193 de 06/08/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 09/08/2021] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=2&data=09/08/2021"
               },
               {
                 "codnormaposterior": "34763238",
@@ -10307,188 +9167,7 @@
                 "comentario": "Declaração de Alteração Permanente",
                 "datAssinatura": "26/08/2021",
                 "datapub": "27/08/2021",
-                "edicao": "34763258",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.195 de 26/08/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/08/2021] (p. 4, col. 1)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "34763238",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Vetada",
-                "datAssinatura": "26/08/2021",
-                "datapub": "27/08/2021",
-                "edicao": "34763258",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.195 de 26/08/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/08/2021] (p. 4, col. 1)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "34763238",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Vetada",
-                "datAssinatura": "26/08/2021",
-                "datapub": "27/08/2021",
-                "edicao": "34763258",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.195 de 26/08/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/08/2021] (p. 4, col. 1)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "34763238",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "26/08/2021",
-                "datapub": "27/08/2021",
-                "edicao": "34763258",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.195 de 26/08/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/08/2021] (p. 4, col. 1)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "34763238",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Vetada",
-                "datAssinatura": "26/08/2021",
-                "datapub": "27/08/2021",
-                "edicao": "34763258",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.195 de 26/08/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/08/2021] (p. 4, col. 1)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "34763238",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Vetada",
-                "datAssinatura": "26/08/2021",
-                "datapub": "27/08/2021",
-                "edicao": "34763258",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.195 de 26/08/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/08/2021] (p. 4, col. 1)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "34763238",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Vetada",
-                "datAssinatura": "26/08/2021",
-                "datapub": "27/08/2021",
-                "edicao": "34763258",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.195 de 26/08/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/08/2021] (p. 4, col. 1)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "34763238",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "26/08/2021",
-                "datapub": "27/08/2021",
-                "edicao": "34763258",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.195 de 26/08/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/08/2021] (p. 4, col. 1)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "34763238",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "26/08/2021",
-                "datapub": "27/08/2021",
-                "edicao": "34763258",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.195 de 26/08/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/08/2021] (p. 4, col. 1)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "34763238",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Vetada",
-                "datAssinatura": "26/08/2021",
-                "datapub": "27/08/2021",
-                "edicao": "34763258",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.195 de 26/08/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/08/2021] (p. 4, col. 1)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "34763238",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Vetada",
-                "datAssinatura": "26/08/2021",
-                "datapub": "27/08/2021",
-                "edicao": "34763258",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.195 de 26/08/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/08/2021] (p. 4, col. 1)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "34763238",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Vetada",
-                "datAssinatura": "26/08/2021",
-                "datapub": "27/08/2021",
-                "edicao": "34763258",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.195 de 26/08/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/08/2021] (p. 4, col. 1)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "34763238",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Vetada",
-                "datAssinatura": "26/08/2021",
-                "datapub": "27/08/2021",
-                "edicao": "34763258",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.195 de 26/08/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/08/2021] (p. 4, col. 1)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "34763238",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Vetada",
-                "datAssinatura": "26/08/2021",
-                "datapub": "27/08/2021",
-                "edicao": "34763258",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.195 de 26/08/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/08/2021] (p. 4, col. 1)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "34763238",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "26/08/2021",
-                "datapub": "27/08/2021",
+                "docComplementar": "34763286",
                 "edicao": "34763258",
                 "itens": {
                   "item": [
@@ -10614,36 +9293,12 @@
                     }
                   ]
                 },
+                "nomeDocComplementar": "Mensagem de Veto Parcial nº 415 de 26/08/2021",
                 "nomeNormaPosterior": "Lei nº 14.195 de 26/08/2021",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 27/08/2021] (p. 4, col. 1)",
                 "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "35339417",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Provisória",
-                "datAssinatura": "27/12/2021",
-                "datapub": "28/12/2021",
-                "edicao": "35339322",
-                "itens": "",
-                "nomeNormaPosterior": "Medida Provisória nº 1.085 de 27/12/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 28/12/2021] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "35339417",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Provisória",
-                "datAssinatura": "27/12/2021",
-                "datapub": "28/12/2021",
-                "edicao": "35339322",
-                "itens": "",
-                "nomeNormaPosterior": "Medida Provisória nº 1.085 de 27/12/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 28/12/2021] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=4&data=27/08/2021"
               },
               {
                 "codnormaposterior": "35339417",
@@ -10711,33 +9366,8 @@
                 "nomeNormaPosterior": "Medida Provisória nº 1.085 de 27/12/2021",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 28/12/2021] (p. 2, col. 1)",
                 "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "35339417",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Provisória",
-                "datAssinatura": "27/12/2021",
-                "datapub": "28/12/2021",
-                "edicao": "35339322",
-                "itens": "",
-                "nomeNormaPosterior": "Medida Provisória nº 1.085 de 27/12/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 28/12/2021] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "35339417",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Provisória",
-                "datAssinatura": "27/12/2021",
-                "datapub": "28/12/2021",
-                "edicao": "35339322",
-                "itens": "",
-                "nomeNormaPosterior": "Medida Provisória nº 1.085 de 27/12/2021",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 28/12/2021] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=2&data=28/12/2021"
               },
               {
                 "codnormaposterior": "35531756",
@@ -10769,85 +9399,8 @@
                 "nomeNormaPosterior": "Lei nº 14.309 de 08/03/2022",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 09/03/2022] (p. 2, col. 2)",
                 "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "35531756",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "08/03/2022",
-                "datapub": "09/03/2022",
-                "edicao": "35531150",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.309 de 08/03/2022",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 09/03/2022] (p. 2, col. 2)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "36009982",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "27/06/2022",
-                "datapub": "28/06/2022",
-                "edicao": "36009492",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.382 de 27/06/2022",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 28/06/2022] (p. 4, col. 2)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "36009982",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "27/06/2022",
-                "datapub": "28/06/2022",
-                "edicao": "36009492",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.382 de 27/06/2022",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 28/06/2022] (p. 4, col. 2)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "36009982",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "27/06/2022",
-                "datapub": "28/06/2022",
-                "edicao": "36009492",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.382 de 27/06/2022",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 28/06/2022] (p. 4, col. 2)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "36009982",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "27/06/2022",
-                "datapub": "28/06/2022",
-                "edicao": "36009492",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.382 de 27/06/2022",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 28/06/2022] (p. 4, col. 2)",
-                "pagina": "4",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "36009982",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "27/06/2022",
-                "datapub": "28/06/2022",
-                "edicao": "36009492",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.382 de 27/06/2022",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 28/06/2022] (p. 4, col. 2)",
-                "pagina": "4",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=2&data=09/03/2022"
               },
               {
                 "codnormaposterior": "36009982",
@@ -10919,7 +9472,8 @@
                 "nomeNormaPosterior": "Lei nº 14.382 de 27/06/2022",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 28/06/2022] (p. 4, col. 2)",
                 "pagina": "4",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=4&data=28/06/2022"
               },
               {
                 "codnormaposterior": "36081282",
@@ -10939,33 +9493,8 @@
                 "nomeNormaPosterior": "Lei nº 14.405 de 12/07/2022",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 13/07/2022] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "36081282",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "12/07/2022",
-                "datapub": "13/07/2022",
-                "edicao": "36080112",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.405 de 12/07/2022",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 13/07/2022] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "36359776",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "21/09/2022",
-                "datapub": "22/09/2022",
-                "edicao": "36359569",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.451 de 21/09/2022",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 22/09/2022] (p. 2, col. 2)",
-                "pagina": "2",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=1&data=13/07/2022"
               },
               {
                 "codnormaposterior": "36359776",
@@ -10992,34 +9521,10 @@
                 },
                 "nomeNormaPosterior": "Lei nº 14.451 de 21/09/2022",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 22/09/2022] (p. 2, col. 2)",
+                "nota": "Estas alterações entram em vigor em 22/10/2022.",
                 "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "36359776",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "21/09/2022",
-                "datapub": "22/09/2022",
-                "edicao": "36359569",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.451 de 21/09/2022",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 22/09/2022] (p. 2, col. 2)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "36839217",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Provisória",
-                "datAssinatura": "14/02/2023",
-                "datapub": "15/02/2023",
-                "edicao": "36839194",
-                "itens": "",
-                "nomeNormaPosterior": "Medida Provisória nº 1.162 de 14/02/2023",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 15/02/2023] (p. 2, col. 2)",
-                "pagina": "2",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=2&data=22/09/2022"
               },
               {
                 "codnormaposterior": "36839217",
@@ -11051,7 +9556,8 @@
                 "nomeNormaPosterior": "Medida Provisória nº 1.162 de 14/02/2023",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 15/02/2023] (p. 2, col. 2)",
                 "pagina": "2",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=2&data=15/02/2023"
               },
               {
                 "codnormaposterior": "36984551",
@@ -11075,33 +9581,8 @@
                 "nomeNormaPosterior": "Decreto nº 11.497 de 20/04/2023",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 24/04/2023] (p. 5, col. 1)",
                 "pagina": "5",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "37377355",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "13/07/2023",
-                "datapub": "14/07/2023",
-                "edicao": "37377332",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.620 de 13/07/2023",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 14/07/2023] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "37377355",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "13/07/2023",
-                "datapub": "14/07/2023",
-                "edicao": "37377332",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.620 de 13/07/2023",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 14/07/2023] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=5&data=24/04/2023"
               },
               {
                 "codnormaposterior": "37377355",
@@ -11153,7 +9634,8 @@
                 "nomeNormaPosterior": "Lei nº 14.620 de 13/07/2023",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 14/07/2023] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=1&data=14/07/2023"
               },
               {
                 "codnormaposterior": "37511520",
@@ -11173,79 +9655,8 @@
                 "nomeNormaPosterior": "Lei nº 14.661 de 23/08/2023",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 24/08/2023] (p. 8, col. 1)",
                 "pagina": "8",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "37511520",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "23/08/2023",
-                "datapub": "24/08/2023",
-                "edicao": "37509563",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.661 de 23/08/2023",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 24/08/2023] (p. 8, col. 1)",
-                "pagina": "8",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "37685971",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "03/10/2023",
-                "datapub": "03/10/2023",
-                "edicao": "37685991",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.690 de 03/10/2023",
-                "nomePub": "Publicação Original   [Diário Oficial da União - Edição Extra  de 03/10/2023] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "723"
-              },
-              {
-                "codnormaposterior": "37756699",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "30/10/2023",
-                "datapub": "31/10/2023",
-                "edicao": "37756719",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.711 de 30/10/2023",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 31/10/2023 - nº 207] (p. 1, col. 2)",
-                "pagina": "1",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "37757044",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "30/10/2023",
-                "datapub": "31/10/2023",
-                "edicao": "37756719",
-                "itens": {
-                  "item": [
-                    {
-                      "comentario": "Alteração",
-                      "dispositivo": "Art. 1584, § 2 "
-                    }
-                  ]
-                },
-                "nomeNormaPosterior": "Lei nº 14.713 de 30/10/2023",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 31/10/2023 - nº 207] (p. 6, col. 2)",
-                "pagina": "6",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "37757044",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "30/10/2023",
-                "datapub": "31/10/2023",
-                "edicao": "37756719",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.713 de 30/10/2023",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 31/10/2023 - nº 207] (p. 6, col. 2)",
-                "pagina": "6",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=8&data=24/08/2023"
               },
               {
                 "codnormaposterior": "37756699",
@@ -11285,20 +9696,29 @@
                 "nomeNormaPosterior": "Lei nº 14.711 de 30/10/2023",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 31/10/2023 - nº 207] (p. 1, col. 2)",
                 "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=1&data=31/10/2023"
               },
               {
-                "codnormaposterior": "37756699",
+                "codnormaposterior": "37757044",
                 "coluna": "2",
                 "comentario": "Declaração de Alteração Permanente",
                 "datAssinatura": "30/10/2023",
                 "datapub": "31/10/2023",
                 "edicao": "37756719",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.711 de 30/10/2023",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 31/10/2023 - nº 207] (p. 1, col. 2)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "itens": {
+                  "item": [
+                    {
+                      "comentario": "Alteração",
+                      "dispositivo": "Art. 1584, § 2 "
+                    }
+                  ]
+                },
+                "nomeNormaPosterior": "Lei nº 14.713 de 30/10/2023",
+                "nomePub": "Publicação Original   [Diário Oficial da União  de 31/10/2023 - nº 207] (p. 6, col. 2)",
+                "pagina": "6",
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=6&data=31/10/2023"
               },
               {
                 "codnormaposterior": "37911511",
@@ -11318,20 +9738,8 @@
                 "nomeNormaPosterior": "Lei nº 14.754 de 12/12/2023",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 13/12/2023] (p. 7, col. 2)",
                 "pagina": "7",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "37911511",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "12/12/2023",
-                "datapub": "13/12/2023",
-                "edicao": "37911344",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.754 de 12/12/2023",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 13/12/2023] (p. 7, col. 2)",
-                "pagina": "7",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=7&data=13/12/2023"
               },
               {
                 "codnormaposterior": "37911511",
@@ -11351,55 +9759,8 @@
                 "nomeNormaPosterior": "Lei nº 14.754 de 12/12/2023",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 13/12/2023] (p. 7, col. 2)",
                 "pagina": "7",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "38544179",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "22/05/2024",
-                "datapub": "27/05/2024",
-                "edicao": "38543903",
-                "itens": {
-                  "item": [
-                    {
-                      "comentario": "Declaração de Interpretação conforme a Constituição",
-                      "dispositivo": "Art. 186, caput "
-                    },
-                    {
-                      "comentario": "Declaração de Interpretação conforme a Constituição",
-                      "dispositivo": "Art. 927, caput "
-                    }
-                  ]
-                },
-                "nomeNormaPosterior": "Acórdão da Ação Direta de Inconstitucionalidade nº 7.055 de 22/05/2024",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/05/2024] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "38544244",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "22/05/2024",
-                "datapub": "27/05/2024",
-                "edicao": "38543903",
-                "itens": {
-                  "item": [
-                    {
-                      "comentario": "Declaração de Interpretação conforme a Constituição",
-                      "dispositivo": "Art. 186, caput "
-                    },
-                    {
-                      "comentario": "Declaração de Interpretação conforme a Constituição",
-                      "dispositivo": "Art. 927, caput "
-                    }
-                  ]
-                },
-                "nomeNormaPosterior": "Acórdão da Ação Direta de Inconstitucionalidade nº 6.792 de 22/05/2024",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 27/05/2024] (p. 1, col. 1)",
-                "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=7&data=13/12/2023"
               },
               {
                 "codnormaposterior": "38672088",
@@ -11474,21 +9835,10 @@
                 },
                 "nomeNormaPosterior": "Lei nº 14.905 de 28/06/2024",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 01/07/2024] (p. 3, col. 2)",
+                "nota": "As alterações produzem efeitos em 30/8/2024, com exceção ao acréscimo do § 2º ao art. 406, que produz efeitos em 1/7/2024.",
                 "pagina": "3",
-                "tipoEdicao": "750"
-              },
-              {
-                "codnormaposterior": "38672088",
-                "coluna": "2",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "28/06/2024",
-                "datapub": "01/07/2024",
-                "edicao": "38672108",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 14.905 de 28/06/2024",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 01/07/2024] (p. 3, col. 2)",
-                "pagina": "3",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=3&data=01/07/2024"
               },
               {
                 "codnormaposterior": "39893545",
@@ -11771,8 +10121,10 @@
                 },
                 "nomeNormaPosterior": "Lei nº 15.040 de 09/12/2024",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 10/12/2024] (p. 3, col. 2)",
+                "nota": "As alterações entram em vigor em 10/12/2025.",
                 "pagina": "3",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=3&data=10/12/2024"
               },
               {
                 "codnormaposterior": "39992950",
@@ -11796,7 +10148,8 @@
                 "nomeNormaPosterior": "Lei nº 15.068 de 23/12/2024",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 24/12/2024] (p. 1, col. 1)",
                 "pagina": "1",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=1&data=24/12/2024"
               },
               {
                 "codnormaposterior": "40180341",
@@ -11819,21 +10172,10 @@
                 },
                 "nomeNormaPosterior": "Lei Complementar nº 214 de 16/01/2025",
                 "nomePub": "Publicação Original   [Diário Oficial da União - Edição Extra  de 16/01/2025 - nº 11-B] (p. 1, col. 1)",
+                "nota": "As restrições previstas nos arts. 1.190 e 1.191 não se aplicam ao Auditor-Fiscal da Receita Federal do Brasil, no exame da contabilidade e da escrituração fiscal de sociedades empresariais e de empresários com a finalidade de revisar a apuração de crédito apresentado nos termos do art. 384 da Lei Complementar nº 214/2024. As alterações produzem efeitos a partir de 1/1/2026.",
                 "pagina": "1",
-                "tipoEdicao": "723"
-              },
-              {
-                "codnormaposterior": "41512391",
-                "coluna": "1",
-                "comentario": "Declaração de Alteração Permanente",
-                "datAssinatura": "30/09/2025",
-                "datapub": "01/10/2025",
-                "edicao": "41512332",
-                "itens": "",
-                "nomeNormaPosterior": "Lei nº 15.224 de 30/09/2025",
-                "nomePub": "Publicação Original   [Diário Oficial da União  de 01/10/2025] (p. 2, col. 1)",
-                "pagina": "2",
-                "tipoEdicao": "750"
+                "tipoEdicao": "723",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=601&pagina=1&data=16/01/2025"
               },
               {
                 "codnormaposterior": "41512391",
@@ -11853,7 +10195,29 @@
                 "nomeNormaPosterior": "Lei nº 15.224 de 30/09/2025",
                 "nomePub": "Publicação Original   [Diário Oficial da União  de 01/10/2025] (p. 2, col. 1)",
                 "pagina": "2",
-                "tipoEdicao": "750"
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=2&data=01/10/2025"
+              },
+              {
+                "codnormaposterior": "44602498",
+                "coluna": "1",
+                "comentario": "Declaração de Alteração Permanente",
+                "datAssinatura": "09/12/2026",
+                "datapub": "10/12/2026",
+                "edicao": "44602437",
+                "itens": {
+                  "item": [
+                    {
+                      "comentario": "Acréscimo",
+                      "dispositivo": "Art. 206, § 6 "
+                    }
+                  ]
+                },
+                "nomeNormaPosterior": "Lei nº 15.579 de 09/12/2026",
+                "nomePub": "Publicação Original   [Diário Oficial da União  de 10/12/2026 - nº 232] (p. 1, col. 1)",
+                "pagina": "1",
+                "tipoEdicao": "750",
+                "urlPubOficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=515&pagina=1&data=10/12/2026"
               }
             ]
           }
